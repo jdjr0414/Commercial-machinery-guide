@@ -106,7 +106,7 @@
 
 # --- EFH-F001 (2026-12-11): one URL per page = the .html URL (canonical, sitemap, internal links, Google/Bing/Copilot all use it).
 # html_handling is "none" in wrangler config, so Cloudflare no longer 307s /x.html -> /x. These rules 301 the extensionless form to .html.
-/index.html    /    301
+/    /index.html    200
 /3d-printing-equipment-financing    /3d-printing-equipment-financing.html    301
 /about    /about.html    301
 /agricultural-equipment-financing    /agricultural-equipment-financing.html    301
