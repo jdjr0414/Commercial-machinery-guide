@@ -58,7 +58,7 @@ After the main equipment table and before the FAQ on every page, add this sectio
           <li style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.85);font-size:0.9rem;"><span style="color:#e8610a;font-weight:700;">✓</span> Decision in 24–48 hours</li>
         </ul>
         <div style="display:flex;gap:14px;flex-wrap:wrap;">
-          <a href="https://axiantpartners.com/match" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get Financing Options →</a>
+          <a href="https://axiantpartners.com/match?utm_source=equipmentfinancehub.com&utm_medium=referral&utm_campaign=landing_sites" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get Financing Options →</a>
           <a href="tel:+19199072611" style="display:inline-flex;align-items:center;gap:8px;color:rgba(255,255,255,0.8);font-weight:600;font-size:0.95rem;text-decoration:none;">📞 (919) 907-2611</a>
         </div>
       </div>
@@ -106,7 +106,7 @@ Replace the existing sticky CTA with this improved version that shows after 300p
   </div>
   <div style="display:flex;gap:12px;align-items:center;flex-shrink:0;">
     <a href="tel:+19199072611" style="color:rgba(255,255,255,0.8);font-weight:600;font-size:0.88rem;text-decoration:none;white-space:nowrap;">📞 Call Now</a>
-    <a href="https://axiantpartners.com/match" target="_blank" rel="noopener noreferrer" style="background:#e8610a;color:#ffffff;padding:10px 22px;border-radius:8px;font-weight:700;font-size:0.9rem;text-decoration:none;white-space:nowrap;">Get Financing →</a>
+    <a href="https://axiantpartners.com/match?utm_source=equipmentfinancehub.com&utm_medium=referral&utm_campaign=landing_sites" target="_blank" rel="noopener noreferrer" style="background:#e8610a;color:#ffffff;padding:10px 22px;border-radius:8px;font-weight:700;font-size:0.9rem;text-decoration:none;white-space:nowrap;">Get Financing →</a>
     <button onclick="document.getElementById('stickyCta').style.display='none'" style="background:none;border:none;color:rgba(255,255,255,0.4);font-size:1.2rem;cursor:pointer;padding:4px;">✕</button>
   </div>
 </div>
