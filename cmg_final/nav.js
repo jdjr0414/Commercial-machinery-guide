@@ -47,3 +47,33 @@
     init();
   }
 })();
+
+/* Lead-form consent: the ONE place this site's consent wording lives.
+   Wording mirrors axiantpartners.com match.html (Terms/Privacy + calls consent, required;
+   separate optional SMS box), adapted to this site's name. Inserted above the submit button of
+   every lead form (#axiantMidForm, #exitForm, or any form with a phone field). The terms box is
+   required, so native validation blocks submit until it is checked. */
+(function () {
+  var LEAD_CONSENT_TERMS = "I agree to the Equipment Finance Hub <a href=\"/privacy-policy.html\" target=\"_blank\">Privacy Policy</a> and <a href=\"/terms-and-conditions.html\" target=\"_blank\">Terms and Conditions</a>, and I consent to receive calls from Axiant Partners at the phone number I provided, including through automated technology, about my inquiry and financing options. Consent is not a condition of any purchase.";
+  var LEAD_CONSENT_SMS = "(Optional) I agree to receive SMS text messages from Axiant Partners at the phone number provided about my financing request, application status and next steps. Consent is not a condition of any purchase. Msg &amp; data rates may apply. Msg frequency varies. Reply STOP to opt out, HELP for help. See our <a href=\"/privacy-policy.html\" target=\"_blank\">Privacy Policy</a> and <a href=\"/terms-and-conditions.html\" target=\"_blank\">Terms</a>.";
+  function addConsent(form) {
+    if (form.querySelector('.lead-consent')) return;
+    var btn = form.querySelector('button[type="submit"], input[type="submit"]');
+    if (!btn) return;
+    var box = document.createElement('div');
+    box.className = 'lead-consent';
+    box.innerHTML =
+      '<label class="lead-consent__item"><input type="checkbox" name="agreeToTerms" value="yes" required><span>' + LEAD_CONSENT_TERMS + '</span></label>' +
+      '<label class="lead-consent__item"><input type="checkbox" name="smsConsent" value="yes"><span>' + LEAD_CONSENT_SMS + '</span></label>';
+    btn.parentNode.insertBefore(box, btn);
+  }
+  function run() {
+    var forms = document.querySelectorAll('#axiantMidForm, #exitForm, form');
+    for (var i = 0; i < forms.length; i++) {
+      var f = forms[i];
+      if (f.id === 'axiantMidForm' || f.id === 'exitForm' || f.querySelector('input[type="tel"], input[name="phone"]')) addConsent(f);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();

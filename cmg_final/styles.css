@@ -1486,3 +1486,15 @@ body.mobile-nav-open {
   /* Belt-and-suspenders: never allow horizontal page scroll. */
   html, body { overflow-x: hidden; }
 }
+
+/* Lead-form consent (nav.js) + legal pages */
+.lead-consent { display: flex; flex-direction: column; gap: 8px; margin: 2px 0 4px; text-align: left; }
+.lead-consent__item { display: flex; align-items: flex-start; gap: 8px; font-size: 0.74rem; line-height: 1.45; font-weight: 400; color: #4a5568; cursor: pointer; }
+.lead-consent__item input { flex: none; width: 16px; height: 16px; margin: 2px 0 0; padding: 0; accent-color: #e8610a; }
+.lead-consent__item a { color: inherit; text-decoration: underline; }
+#axiantMidForm .lead-consent__item { color: rgba(255,255,255,0.75); }
+.legal-prose h2 { font-size: 1.3rem; margin: 32px 0 12px; color: var(--navy, #0a1628); }
+.legal-prose h2:first-child { margin-top: 0; }
+.legal-prose p { margin: 0 0 14px; line-height: 1.7; }
+.legal-prose ul { padding-left: 1.25rem; margin: 0 0 14px; line-height: 1.7; }
+.legal-prose li { margin-bottom: 6px; }
