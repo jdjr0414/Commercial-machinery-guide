@@ -1498,3 +1498,6 @@ body.mobile-nav-open {
 .legal-prose p { margin: 0 0 14px; line-height: 1.7; }
 .legal-prose ul { padding-left: 1.25rem; margin: 0 0 14px; line-height: 1.7; }
 .legal-prose li { margin-bottom: 6px; }
+/* Footer bottom links wrap on narrow screens (6 links after Privacy/Terms were added) */
+.footer-bottom-links { flex-wrap: wrap; justify-content: center; row-gap: 8px; }
+.footer-bottom > * { min-width: 0; max-width: 100%; }
