@@ -107,11 +107,11 @@
 # --- EFH-F001 (2026-12-11): one URL per page = the .html URL (canonical, sitemap, internal links, Google/Bing/Copilot all use it).
 # html_handling is "none" in wrangler config, so Cloudflare no longer 307s /x.html -> /x. These rules 301 the extensionless form to .html.
 /    /index.html    200
-/3d-printing-equipment-financing    /3d-printing-equipment-financing.html    301
+/3d-printing-equipment-financing    /manufacturing-equipment-financing.html    301
 /about    /about.html    301
 /agricultural-equipment-financing    /agricultural-equipment-financing.html    301
 /all-commercial-equipment    /all-commercial-equipment.html    301
-/american-vs-asian-equipment-financing    /american-vs-asian-equipment-financing.html    301
+/american-vs-asian-equipment-financing    /new-vs-used-equipment-financing.html    301
 /asphalt-paver-financing    /asphalt-paver-financing.html    301
 /automated-warehouse-equipment-financing    /automated-warehouse-equipment-financing.html    301
 /backhoe-loader-financing    /backhoe-loader-financing.html    301
@@ -126,7 +126,7 @@
 /caterpillar-equipment-financing    /caterpillar-equipment-financing.html    301
 /cnc-machine-financing    /cnc-machine-financing.html    301
 /cnc-machining-business-income    /cnc-machining-business-income.html    301
-/cnh-industrial-equipment-financing    /cnh-industrial-equipment-financing.html    301
+/cnh-industrial-equipment-financing    /new-holland-equipment-financing.html    301
 /combine-harvester-financing    /combine-harvester-financing.html    301
 /commercial-greenhouse-financing    /commercial-greenhouse-financing.html    301
 /concrete-pump-truck-financing    /concrete-pump-truck-financing.html    301
@@ -162,7 +162,7 @@
 /how-to-start-data-center-colocation-business    /how-to-start-data-center-colocation-business.html    301
 /how-to-start-equipment-rental-business    /how-to-start-equipment-rental-business.html    301
 /how-to-start-tree-service-business    /how-to-start-tree-service-business.html    301
-/hurco-cnc-financing    /hurco-cnc-financing.html    301
+/hurco-cnc-financing    /cnc-machine-financing.html    301
 /hvac-equipment-financing    /hvac-equipment-financing.html    301
 /hyster-yale-forklift-financing    /hyster-yale-forklift-financing.html    301
 /illinois-equipment-financing    /illinois-equipment-financing.html    301
@@ -310,3 +310,9 @@
 /trencher-financing    /all-commercial-equipment.html    301
 /veterinary-equipment-financing    /all-commercial-equipment.html    301
 /wacker-neuson-equipment-financing    /all-commercial-equipment.html    301
+
+# EFH-P002 (2026-12-31): 0 Google impressions in 90 days; merged into the closest page on the same topic
+/american-vs-asian-equipment-financing.html    /new-vs-used-equipment-financing.html    301
+/hurco-cnc-financing.html    /cnc-machine-financing.html    301
+/3d-printing-equipment-financing.html    /manufacturing-equipment-financing.html    301
+/cnh-industrial-equipment-financing.html    /new-holland-equipment-financing.html    301
